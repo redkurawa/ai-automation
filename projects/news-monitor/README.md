@@ -24,7 +24,7 @@ flowchart TD
 
 ![Workflow in n8n](images/workflow_news_monitor.jpg)
 
-![Result in Telegram](images/telegram.jpeg)
+<img src="images/telegram.jpeg" alt="Result in Telegram" width="300">
 
 ## How it works
 
