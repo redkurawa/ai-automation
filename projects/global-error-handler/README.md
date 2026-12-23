@@ -18,6 +18,23 @@ flowchart TD
     E -- yes --> F["Extra Telegram alert with feed URL"]
 ```
 
+## Screenshots
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/workflow.jpg" alt="Global error handler workflow in n8n"><br>
+      Global error handler workflow: catches unhandled execution failures from other n8n workflows and sends error alerts.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/to_config.jpg" alt="Global error handler configuration in n8n workflow settings"><br>
+      How to activate the global error handler: open workflow <strong>Settings</strong>, set <strong>Error Workflow</strong> to this handler workflow, and save.
+    </td>
+  </tr>
+</table>
+
 ## How it works
 
 1. n8n calls this workflow when an attached workflow fails.
