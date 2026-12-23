@@ -26,6 +26,16 @@ flowchart TD
     J --> K[Send to Telegram]
     K --> L[Mark as sent]
 ```
+![Workflow in n8n](images/workflow.jpg)
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/telegram.jpeg" alt="Telegram notification" width="300"><br>
+      Telegram notification
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
