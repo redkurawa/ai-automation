@@ -37,6 +37,7 @@ flowchart TD
 ## Screenshots
 
 ![Workflow in n8n](images/lead%20capture.jpg)
+![crm airtable](images/crm.jpg)
 
 <table>
   <tr>
