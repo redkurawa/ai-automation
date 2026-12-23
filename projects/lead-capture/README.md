@@ -34,6 +34,12 @@ flowchart TD
     J --> L["Reply to the web form"]
 ```
 
+## Screenshots
+
+![Workflow in n8n](images/lead capture.jpg)
+
+![Result in Telegram](images/telegram-result.png)
+
 ## How it works
 
 1. A lead arrives from the web form (webhook) or from a Gmail message with a specific label.
