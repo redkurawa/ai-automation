@@ -38,7 +38,7 @@ flowchart TD
 
 ![Workflow in n8n](images/lead%20capture.jpg)
 
-![Result in Telegram](images/telegram-result.png)
+![Result in Telegram](images/telegram-result.jpeg)
 
 ## How it works
 
