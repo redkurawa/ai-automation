@@ -38,7 +38,18 @@ flowchart TD
 
 ![Workflow in n8n](images/lead%20capture.jpg)
 
-<img src="images/telegram-result.jpeg" alt="Result in Telegram" width="300">
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/telegram-result.jpeg" alt="Telegram notification" width="300"><br>
+      Telegram
+    </td>
+    <td align="center" valign="top">
+      <img src="images/slack-result.jpeg" alt="Slack notification" width="300"><br>
+      Slack
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
