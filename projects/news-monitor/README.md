@@ -28,7 +28,7 @@ flowchart TD
   <tr>
     <td align="center" valign="top">
       <img src="images/telegram.jpeg" alt="Telegram notification" width="300"><br>
-      Telegram
+      Telegram notification
     </td>
   </tr>
 </table>
