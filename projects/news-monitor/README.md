@@ -20,6 +20,12 @@ flowchart TD
     F --> G["Remember the alert"]
 ```
 
+## Screenshots
+
+![Workflow in n8n](images/workflow_news_monitor.jpg)
+
+![Result in Telegram](images/telegram.jpeg)
+
 ## How it works
 
 1. The n8n API returns recent News Digest executions.
