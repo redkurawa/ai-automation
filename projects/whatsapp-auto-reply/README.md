@@ -19,7 +19,18 @@ flowchart TD
     E --> F["Send reply"]
     F --> G["Release lock"]
 ```
+## Screenshots
 
+![Workflow in n8n](images/workflow.jpg)
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/telegram.jpeg" alt="WhatsApp auto-reply greeting and prayer based on server time" width="300"><br>
+      WhatsApp auto-reply workflow: when someone sends a greeting like "Selamat petang", n8n replies with a time-aware greeting and a prayer/blessing based on the server clock (e.g., "Selamat malam! Semoga keluarga Anda selalu diberi perlindungan dan keberkahan." in the screenshot).
+    </td>
+  </tr>
+</table>
 ## How it works
 
 1. GoWA sends each incoming message to a webhook.
