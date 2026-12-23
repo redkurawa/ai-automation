@@ -26,7 +26,7 @@ flowchart TD
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="images/telegram.jpeg" alt="WhatsApp auto-reply greeting and prayer based on server time" width="300"><br>
+      <img src="images/whatsapp.jpg" alt="WhatsApp auto-reply greeting and prayer based on server time" width="300"><br>
       WhatsApp auto-reply workflow: when someone sends a greeting like "Selamat petang", n8n replies with a time-aware greeting and a prayer/blessing based on the server clock (e.g., "Selamat malam! Semoga keluarga Anda selalu diberi perlindungan dan keberkahan." in the screenshot).
     </td>
   </tr>
