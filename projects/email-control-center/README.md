@@ -22,27 +22,27 @@ flowchart TD
 ```
 ## Screenshots
 
-<table>
+<table width="100%">
   <tr>
     <td colspan="2" align="center" valign="top">
-      <img src="images/workflow-incoming-email.jpg" alt="Workflow email masuk"><br>
-      Contoh workflow: membaca email masuk via IMAP, membuat ringkasan, mengirim ke Telegram, serta memfilter pengirim tertentu untuk notifikasi WhatsApp
+      <img src="images/workflow-incoming-email.jpg" alt="Workflow for incoming email"><br>
+      Sample workflow: retrieves incoming emails via IMAP, generates a summary, and sends it to Telegram. It also filters specific senders to trigger WhatsApp notifications.
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <img src="images/workflow-telegram-cmd.jpg" alt="Workflow perintah Telegram"><br>
-      Contoh workflow: memproses perintah masuk dari Telegram (/del, /fw, atau /re)
+      <img src="images/workflow-telegram-cmd.jpg" alt="Workflow for Telegram commands"><br>
+      Sample workflow: triggered when a command (<code>/del</code>, <code>/fw</code>, or <code>/re</code>) is received from Telegram.
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="images/telegram.jpg" alt="Notifikasi email masuk di Telegram" width="300"><br>
-      Notifikasi email masuk di Telegram
+      <img src="images/telegram.jpg" alt="Telegram incoming notification" width="300"><br>
+      Incoming email notification on Telegram
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="images/del%20in%20action.jpg" alt="Perintah Telegram untuk memproses email masuk" width="300"><br>
-      Perintah di Telegram untuk memproses email masuk
+      <img src="images/del%20in%20action.jpg" alt="Telegram command in action" width="300"><br>
+      Executing a Telegram command to process an incoming email
     </td>
   </tr>
 </table>
