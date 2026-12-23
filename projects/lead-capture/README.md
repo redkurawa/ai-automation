@@ -36,7 +36,7 @@ flowchart TD
 
 ## Screenshots
 
-![Workflow in n8n](images/lead capture.jpg)
+![Workflow in n8n](images/lead%20capture.jpg)
 
 ![Result in Telegram](images/telegram-result.png)
 
