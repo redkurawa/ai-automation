@@ -24,25 +24,25 @@ flowchart TD
 
 <table>
   <tr>
-    <td align="center" valign="top">
+    <td colspan="2" align="center" valign="top">
       <img src="images/workflow-incoming-email.jpg" alt="workflow-incoming-email"><br>
-      sample workflow, for incoming email use IMAP, make summary and send to telegram, also make filter for spesific sender notify on whatsapp
+      Sample workflow: read incoming email via IMAP, generate a summary, send it to Telegram, and filter specific senders to notify on WhatsApp.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <img src="images/workflow-telegram-cmd.jpg" alt="workflow-telegram-cmd"><br>
+      Sample workflow: handle incoming Telegram commands (<code>/del</code>, <code>/fw</code>, or <code>/re</code>).
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <img src="images/workflow-telegram-cmd.jpg" alt="workflow-telegram-cmd"><br>
-      sample workflow, when incoming command recive from telegram, /del /fw or /re
-    </td>
-  </tr>
-      <tr>
-    <td align="center" valign="top">
       <img src="images/telegram.jpg" alt="Telegram incoming notification" width="300"><br>
-      Telegram incoming email
+      Telegram notification for incoming email
     </td>
     <td align="center" valign="top">
-      <img src="images/del%20in%20action.jpg" alt="Slack notification" width="300"><br>
-      command on Telegram to process incoming email
+      <img src="images/del%20in%20action.jpg" alt="Telegram command in action" width="300"><br>
+      Telegram command in action for processing incoming email
     </td>
   </tr>
 </table>
