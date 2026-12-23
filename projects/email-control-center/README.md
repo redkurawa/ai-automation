@@ -20,6 +20,22 @@ flowchart TD
     F -- yes --> H["Run action on the mailbox"]
     H --> I["Report success or failure"]
 ```
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/workflow-incoming-email.jpg" alt="workflow-incoming-email" width="300"><br>
+      sample workflow, for incoming email use IMAP, make summary and send to telegram, also make filter for spesific sender notify on whatsapp
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="images/workflow-telegram-cmd.jpg" alt="workflow-telegram-cmd" width="300"><br>
+      sample workflow, when incoming command recive from telegram, /del /fw or /re
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
